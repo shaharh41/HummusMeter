@@ -1,0 +1,5 @@
+requests
+livepopulartimes
+beautifulsoup4
+pytest
+python-dotenv

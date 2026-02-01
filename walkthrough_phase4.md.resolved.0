@@ -1,0 +1,23 @@
+# Walkthrough - Phase 4: Stylize
+
+## Changes Implemented
+- **Frontend Architecture:** Defined Cyber Intel aesthetic (Dark/Neon) in [architecture/frontend.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/frontend.md).
+- **Dashboard:** Built a React + Vite + Tailwind application in `dashboard/`.
+- **Components:**
+    - [LocationCard.jsx](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/dashboard/src/components/LocationCard.jsx): Displays live busyness with scanline effects and logic-based coloring.
+    - [Header.jsx](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/dashboard/src/components/Header.jsx): Shows dynamic DEFCON status logic.
+    - [IntelFeed.jsx](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/dashboard/src/components/IntelFeed.jsx): Typewriter-style alert feed.
+- **Integration:** Updated [main.py](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/main.py) to deploy [payload.json](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/.tmp/final_payload.json) directly to the dashboard's `public/` folder.
+
+## Verification
+- **Build:** `npm run build` passed successfully (Frontend logic is valid).
+- **Backend:** [main.py](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/main.py) updated to support dual-path saving.
+
+## How to View
+1. Open the terminal `Readlines` or system terminal.
+2. Navigate to `dashboard/`: `cd dashboard`.
+3. Run `npm run dev`.
+4. Open `http://localhost:5173` to view the **Hakirya Pizza Index Dashboard**.
+
+## Next Steps
+Proceed to **Phase 5: Trigger** to set up automation (CRON/Lifecycle).

@@ -1,0 +1,15 @@
+# Project Constitution
+
+## Data Schemas
+<!-- To be defined after Discovery -->
+
+## Behavioral Rules
+<!-- To be defined after Discovery -->
+
+## Architectural Invariants
+- **Layer 1:** SOPs (`architecture/`)
+- **Layer 2:** Navigation
+- **Layer 3:** Tools (`tools/`)
+- **Golden Rule:** If logic changes, update the SOP before updating the code.
+
+## Maintenance Log

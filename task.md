@@ -1,0 +1,23 @@
+# Task Checklist
+
+- [x] **Protocol 0: Initialization**
+    - [x] Initialize Project Memory (`task_plan.md`, `findings.md`, `progress.md`, `gemini.md`)
+    - [x] Ask Discovery Questions
+    - [x] Define Data Schema in `gemini.md`
+    - [x] Approve Blueprint in `task_plan.md`
+- [x] **Phase 1: Blueprint**
+    - [x] Research
+- [x] **Phase 2: Link**
+    - [x] Verification
+    - [x] Handshake
+- [x] **Phase 3: Architect**
+    - [x] Layer 1: Architecture (SOPs)
+    - [x] Layer 2: Navigation
+    - [x] Layer 3: Tools
+- [x] **Phase 4: Stylize**
+    - [x] Payload Refinement
+    - [x] UI/UX
+- [x] **Phase 5: Trigger**
+    - [x] Cloud Transfer (Instructions in `deployment.md`)
+    - [x] Automation (`scheduler.py`)
+    - [x] Documentation (`maintenance.md`)

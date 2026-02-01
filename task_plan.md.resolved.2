@@ -1,0 +1,41 @@
+# Task Plan
+
+## Phases
+1. **B**lueprint (Vision & Logic)
+2. **L**ink (Connectivity)
+3. **A**rchitect (The 3-Layer Build)
+4. **S**tylize (Refinement & UI)
+5. **T**rigger (Deployment)
+
+## Proposed Changes
+
+### Layer 1: Architecture (SOPs)
+- [NEW] [architecture/data_collection.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/data_collection.md) (Done)
+- [NEW] [architecture/analysis.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/analysis.md) (Done)
+- [NEW] [architecture/delivery.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/delivery.md) (Done)
+
+### Layer 3: Tools (The Engines)
+- [NEW] `tools/fetch_busyness.py`
+    - Implements logic from [data_collection.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/data_collection.md).
+    - Function: `get_live_busyness(target_list)`.
+- [NEW] `tools/fetch_alerts.py`
+    - Implements logic from [data_collection.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/data_collection.md).
+    - Function: `get_red_alerts()`.
+- [NEW] `tools/analyze_risk.py`
+    - Implements logic from [analysis.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/analysis.md).
+    - Function: `calculate_index(busyness_data, alerts_data)`.
+- [NEW] `tools/build_payload.py`
+    - Implements logic from [delivery.md](file:///C:/Users/Hugh%20Jass/.gemini/antigravity/brain/7fbdc3ab-8423-4a41-9c71-03a53430801d/architecture/delivery.md).
+    - Function: `construct_payload(analysis_result)`.
+
+### Layer 2: Navigation (The Brain)
+- [NEW] `main.py`
+    - Orchestrates the flow: Fetch -> Analyze -> Build -> Deliver.
+    - Handles exceptions and logging.
+
+## Verification Plan
+### Automated Tests
+- **Unit Tests:** Create `tests/test_tools.py` using `pytest`.
+    - Test `analyze_risk` with mock data (high variance = index increase).
+    - Test `build_payload` checks schema compliance.
+- **Integration Test:** Run `main.py` and verify `final_payload.json` is generated and valid.
